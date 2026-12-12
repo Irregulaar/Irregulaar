@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-purple.png" alt="Irregulaar — Kevin Sanchez, developer from Colombia" width="100%">
+<img src="./assets/banner-purple-v2.png" alt="Irregulaar — Kevin Sanchez, developer from Colombia" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/portfolio-irregulaaar.vercel.app-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=vercel&logoColor=white)](https://irregulaaar.vercel.app)
 [![X](https://img.shields.io/badge/x-@Irregulaaaar-9C7CFF?style=for-the-badge&labelColor=2A1A4A&logo=x&logoColor=white)](https://x.com/Irregulaaaar)
