@@ -1,14 +1,10 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-  <img src="./assets/hero-light.svg" alt="Irregular — Kevin Sanchez, frontend developer from Colombia" width="100%">
-</picture>
-
 <div align="center">
 
-[![Portafolio](https://img.shields.io/badge/portafolio-irregulaaar.vercel.app-A78BFA?style=flat-square&labelColor=0B0F14&logo=vercel&logoColor=white)](https://irregulaaar.vercel.app)
-[![X](https://img.shields.io/badge/x-@Irregulaaaar-0B0F14?style=flat-square&logo=x&logoColor=white)](https://x.com/Irregulaaaar)
-![Discord](https://img.shields.io/badge/discord-irregulaaar-5865F2?style=flat-square&logo=discord&logoColor=white)
+<img src="./assets/banner-purple.png" alt="Irregulaar — Kevin Sanchez, frontend developer from Colombia" width="100%">
+
+[![Portafolio](https://img.shields.io/badge/portafolio-irregulaaar.vercel.app-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=vercel&logoColor=white)](https://irregulaaar.vercel.app)
+[![X](https://img.shields.io/badge/x-@Irregulaaaar-9C7CFF?style=for-the-badge&labelColor=2A1A4A&logo=x&logoColor=white)](https://x.com/Irregulaaaar)
+![Discord](https://img.shields.io/badge/Discord-irregulaaar-B79CFF?style=for-the-badge&labelColor=2A1A4A&logo=discord&logoColor=white)
 
 </div>
 
@@ -22,68 +18,43 @@ Cuando no estoy peleándome con CSS, estoy automatizando cosas en Linux, mirando
 
 - 🔭 **Construyendo** proyectos pequeños y aprendiendo en público.
 - 🌱 **Aprendiendo** React a fondo y dando el salto hacia full-stack.
+- 📱 **Entrando a Android** con Kotlin: mi primer proyecto móvil ya está en marcha.
 - 🧪 **Explorando** Linux, Wayland, X11 y automatizaciones que probablemente no necesito.
 - 🇨🇴 **Desde** Colombia.
 
-## 🧩 Proyectos
+## 🌸 Proyecto destacado
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://codeknockout.onrender.com">
-        <img src="./assets/projects/codeknockout.png" alt="Code Knockout — editor de código" width="100%">
-      </a>
-      <br><br>
-      <strong>Code Knockout</strong><br>
-      Arena de programación competitiva con Monaco Editor y Python ejecutándose en el navegador.<br>
-      <sub>React · Monaco · Pyodide</sub><br>
-      <a href="https://github.com/Irregulaar/CodeKnockout">repo</a> · <a href="https://codeknockout.onrender.com">demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://platica.onrender.com">
-        <img src="./assets/projects/platica.png" alt="Platica — chat en tiempo real" width="100%">
-      </a>
-      <br><br>
-      <strong>Platica</strong><br>
-      Chat en tiempo real con mensajes de voz y envío de archivos.<br>
-      <sub>React · Tailwind</sub><br>
-      <a href="https://github.com/Autisogino-Organization/Platica">repo</a> · <a href="https://platica.onrender.com">demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://yourtodoo.onrender.com">
-        <img src="./assets/projects/yourtodoo.png" alt="YourToDoo — tableros de tareas" width="100%">
-      </a>
-      <br><br>
-      <strong>YourToDoo</strong><br>
-      Tableros de tareas con una interfaz limpia y persistencia local.<br>
-      <sub>React 19 · Tailwind · Vite</sub><br>
-      <a href="https://github.com/Irregulaar/To-Do">repo</a> · <a href="https://yourtodoo.onrender.com">demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>También en el taller</strong><br><br>
-      <a href="https://sapobot.vercel.app">sapobot</a> — una versión personalizada de Lightbot para aprender lógica.<br><br>
-      <a href="https://github.com/Irregulaar/fake-social-media">fake-social-media</a> — una recreación de los chats de X y Messenger.<br><br>
-      <a href="https://irregulaaar.vercel.app">portfolio-web</a> — mi portafolio, en versión sitio web.<br><br>
-      <sub>Y varios experimentos privados que se quedan en el taller.</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+[![Lumi](https://raw.githubusercontent.com/Irregulaar/lumi-player/main/docs/banner.png)](https://github.com/Irregulaar/lumi-player)
+
+### 🎧 Lumi
+
+Reproductor de música y video para Android: biblioteca local con artistas, tags y
+playlists, visualizador en vivo, letras sincronizadas, 8 temas (morado incluido 💜),
+4 idiomas y descargas de YouTube desde la propia app.
+
+<sub>Kotlin · Jetpack Compose · Media3 · Room · yt-dlp</sub>
+
+[![Repositorio](https://img.shields.io/badge/repo-Irregulaar%2Flumi--player-7C5AED?style=for-the-badge&labelColor=2A1A4A)](https://github.com/Irregulaar/lumi-player)
+[![Última versión](https://img.shields.io/github/v/release/Irregulaar/lumi-player?label=%C3%BAltima%20versi%C3%B3n&color=9C7CFF&style=for-the-badge)](https://github.com/Irregulaar/lumi-player/releases/latest)
+[![Descargas](https://img.shields.io/github/downloads/Irregulaar/lumi-player/total?label=descargas&color=B79CFF&style=for-the-badge)](https://github.com/Irregulaar/lumi-player/releases)
+
+</div>
 
 ## 🛠️ Con qué trabajo
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Creact%2Ctailwind%2Cvite%2Cpython%2Clua%2Cmysql%2Cgit%2Cgithub%2Clinux&amp;theme=dark&amp;perline=12">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Creact%2Ctailwind%2Cvite%2Cpython%2Clua%2Cmysql%2Cgit%2Cgithub%2Clinux&amp;theme=light&amp;perline=12">
-  <img src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Creact%2Ctailwind%2Cvite%2Cpython%2Clua%2Cmysql%2Cgit%2Cgithub%2Clinux&amp;theme=light&amp;perline=12" alt="HTML, CSS, JavaScript, React, Tailwind, Vite, Python, Lua, MySQL, Git, GitHub y Linux" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,kotlin,android,python,lua,mysql,git,github,linux&amp;theme=dark&amp;perline=14">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,kotlin,android,python,lua,mysql,git,github,linux&amp;theme=light&amp;perline=14">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,kotlin,android,python,lua,mysql,git,github,linux&amp;theme=light&amp;perline=14" alt="HTML, CSS, JavaScript, React, Tailwind, Vite, Kotlin, Android, Python, Lua, MySQL, Git, GitHub y Linux" width="100%">
 </picture>
 
-Mi zona de confort es el frontend: **React**, **Tailwind** y **Vite**. Del otro lado, **Python** y **PySide6** para automatizar y construir herramientas de escritorio. También he tocado **Lua**, **SQL** y bastante **Linux** — suficiente como para saber cuándo culpar a Wayland.
+Mi zona de confort es el frontend: **React**, **Tailwind** y **Vite**. Del otro lado, **Python** y **PySide6** para automatizar y construir herramientas de escritorio. Últimamente también **Kotlin** y **Android** con Jetpack Compose. También he tocado **Lua**, **SQL** y bastante **Linux** — suficiente como para saber cuándo culpar a Wayland.
 
 <div align="center">
   <br>
   <sub>"Amamos lo que amamos. La razón no entra en juego." — Patrick Rothfuss</sub>
   <br><br>
-  <sub>Hecho con ❤️ desde Colombia · <a href="https://irregulaaar.vercel.app">portafolio</a> · <a href="https://x.com/Irregulaaaar">X</a> · Discord <code>irregulaaar</code></sub>
+  <sub>Hecho con 💜 desde Colombia · <a href="https://irregulaaar.vercel.app">portafolio</a> · <a href="https://x.com/Irregulaaaar">X</a> · Discord <code>irregulaaar</code></sub>
 </div>
