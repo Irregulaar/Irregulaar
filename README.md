@@ -14,14 +14,13 @@ Hi, I'm **Kevin Sanchez** — **Irregular** online. I'm from Colombia and since 
 
 The visual side hooked me (interfaces, details, CSS), but that doesn't make me a pro: it makes me a curious person who's been at this for a short time and puts in the effort. This profile is part of that learning process, not the résumé of someone who already has it all figured out.
 
-When I'm not fighting with CSS, I'm automating things on Linux, looking into how Wayland works, or building projects nobody asked for. Some turn out fine, others stay half-done, and that's okay: that's how you learn.
+When I'm not fighting with CSS, I'm building small projects nobody asked for. Some turn out fine, others stay half-done, and that's okay: that's how you learn.
 
 ## ⚡ Now
 
 - 🟣 **Learning in public** — small projects, mistakes included.
 - 🟣 **Trying to truly understand React** before even thinking about full-stack.
 - 🟣 **Learning Android with Kotlin**, building Lumi along the way.
-- 🟣 **Tinkering with** Linux, Wayland, X11 and automations I probably don't need.
 - 🟣 **From** Colombia.
 
 ## 🌸 Featured project
@@ -64,11 +63,10 @@ together by learning as I went, mistakes along the way. Far from perfect, but it
 ![MySQL](https://img.shields.io/badge/MySQL-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=linux&logoColor=white)
 
 </div>
 
-Let's be honest: **I don't master any of these**. They're things I've touched to make small projects, at very different levels: with **React**, **Tailwind** and **Vite** I get by a bit more; **Python** has served me for automating and experimenting; **Kotlin** and **Android** are brand new to me (Lumi is my first app); and from **Lua**, **SQL** and **Linux** I know enough to get around… and enough to know when to blame Wayland.
+Let's be honest: **I don't master any of these**. They're things I've touched to make small projects, at very different levels: with **React**, **Tailwind** and **Vite** I get by a bit more; **Python** has served me for automating and experimenting; **Kotlin** and **Android** are brand new to me (Lumi is my first app); and from **Lua** and **SQL** I know enough to get around.
 
 If you know more than me about any of this, any advice is welcome: I'm here to learn.
 
