@@ -10,16 +10,18 @@
 
 ## `$ whoami`
 
-Hola, soy **Kevin Sanchez** — **Irregular** en internet. Soy de Colombia y desde **marzo de 2025** estoy metido de lleno en el desarrollo web. Ya sabía algo de programación, pero el frontend me atrapó por la parte visual y el detalle. Todavía estoy aprendiendo, y me gusta cada vez más.
+Hola, soy **Kevin Sanchez** — **Irregular** en internet. Soy de Colombia y desde **marzo de 2025** estoy metido en esto del desarrollo web. Ya sabía algo de programación antes, pero seamos honestos: **no soy un experto en nada de esto todavía**. Estoy aprendiendo sobre la marcha — rompiendo cosas, buscando cómo funcionan y volviéndolas a armar.
 
-Cuando no estoy peleándome con CSS, estoy automatizando cosas en Linux, mirando cómo funciona Wayland o construyendo proyectos que probablemente nadie me pidió.
+La parte visual me atrapó (el frontend, el detalle, el CSS), pero eso no me hace pro: me hace alguien curioso que lleva poco tiempo y le pone ganas. Este perfil es parte de ese aprendizaje, no el currículum de alguien que ya la tiene clara.
+
+Cuando no estoy peleándome con CSS, estoy automatizando cosas en Linux, mirando cómo funciona Wayland o construyendo proyectos que probablemente nadie me pidió. Unos salen bien, otros quedan a medias, y está bien: así se aprende.
 
 ## ⚡ Ahora
 
-- 🔭 **Construyendo** proyectos pequeños y aprendiendo en público.
-- 🌱 **Aprendiendo** React a fondo y dando el salto hacia full-stack.
-- 📱 **Entrando a Android** con Kotlin: mi primer proyecto móvil ya está en marcha.
-- 🧪 **Explorando** Linux, Wayland, X11 y automatizaciones que probablemente no necesito.
+- 🔭 **Aprendiendo en público** — proyectos pequeños, errores incluidos.
+- 🌱 **Intentando entender React de verdad** antes de pensar en full-stack.
+- 📱 **Aprendiendo Android con Kotlin**, construyendo Lumi sobre la marcha.
+- 🧪 **Trasteando** Linux, Wayland, X11 y automatizaciones que probablemente no necesito.
 - 🇨🇴 **Desde** Colombia.
 
 ## 🌸 Proyecto destacado
@@ -34,6 +36,9 @@ Reproductor de música y video para Android: biblioteca local con artistas, tags
 playlists, visualizador en vivo, letras sincronizadas, 8 temas (morado incluido 💜),
 4 idiomas y descargas de YouTube desde la propia app.
 
+Es mi primer proyecto en Android y el más grande que he hecho: salió a punta de
+aprender sobre la marcha, con errores en el camino. Lejos de perfecto, pero es mío.
+
 <sub>Kotlin · Jetpack Compose · Media3 · Room · yt-dlp</sub>
 
 [![Repositorio](https://img.shields.io/badge/repo-Irregulaar%2Flumi--player-7C5AED?style=for-the-badge&labelColor=2A1A4A)](https://github.com/Irregulaar/lumi-player)
@@ -42,7 +47,7 @@ playlists, visualizador en vivo, letras sincronizadas, 8 temas (morado incluido 
 
 </div>
 
-## 🛠️ Con qué trabajo
+## 🧰 Cosas que he tocado (y sigo aprendiendo)
 
 <div align="center">
 
@@ -63,7 +68,9 @@ playlists, visualizador en vivo, letras sincronizadas, 8 temas (morado incluido 
 
 </div>
 
-Mi zona de confort es el frontend: **React**, **Tailwind** y **Vite**. Del otro lado, **Python** y **PySide6** para automatizar y construir herramientas de escritorio. Últimamente también **Kotlin** y **Android** con Jetpack Compose. También he tocado **Lua**, **SQL** y bastante **Linux** — suficiente como para saber cuándo culpar a Wayland.
+Seamos sinceros: **no domino ninguno de estos**. Son cosas que he tocado para hacer proyectos pequeños, en niveles muy distintos: con el frontend (**React**, **Tailwind**, **Vite**) me defiendo un poco más; **Python** me ha servido para automatizar y experimentar; **Kotlin** y **Android** son nuevísimos para mí (Lumi es mi primera app); y de **Lua**, **SQL** y **Linux** sé lo suficiente para moverme… y para saber cuándo culpar a Wayland.
+
+Si sabés más que yo de algo de esto, cualquier consejo es bienvenido: estoy acá para aprender.
 
 <div align="center">
   <br>
