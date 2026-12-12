@@ -44,11 +44,24 @@ playlists, visualizador en vivo, letras sincronizadas, 8 temas (morado incluido 
 
 ## 🛠️ Con qué trabajo
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,kotlin,android,python,lua,mysql,git,github,linux&amp;theme=dark&amp;perline=14">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,kotlin,android,python,lua,mysql,git,github,linux&amp;theme=light&amp;perline=14">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,kotlin,android,python,lua,mysql,git,github,linux&amp;theme=light&amp;perline=14" alt="HTML, CSS, JavaScript, React, Tailwind, Vite, Kotlin, Android, Python, Lua, MySQL, Git, GitHub y Linux" width="100%">
-</picture>
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=react&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=vite&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=android&logoColor=white)
+![Python](https://img.shields.io/badge/Python-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=python&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=lua&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=linux&logoColor=white)
+
+</div>
 
 Mi zona de confort es el frontend: **React**, **Tailwind** y **Vite**. Del otro lado, **Python** y **PySide6** para automatizar y construir herramientas de escritorio. Últimamente también **Kotlin** y **Android** con Jetpack Compose. También he tocado **Lua**, **SQL** y bastante **Linux** — suficiente como para saber cuándo culpar a Wayland.
 
