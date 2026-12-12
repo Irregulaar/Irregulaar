@@ -2,7 +2,7 @@
 
 <img src="./assets/banner-purple.png" alt="Irregulaar — Kevin Sanchez, frontend developer from Colombia" width="100%">
 
-[![Portafolio](https://img.shields.io/badge/portafolio-irregulaaar.vercel.app-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=vercel&logoColor=white)](https://irregulaaar.vercel.app)
+[![Portfolio](https://img.shields.io/badge/portfolio-irregulaaar.vercel.app-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=vercel&logoColor=white)](https://irregulaaar.vercel.app)
 [![X](https://img.shields.io/badge/x-@Irregulaaaar-9C7CFF?style=for-the-badge&labelColor=2A1A4A&logo=x&logoColor=white)](https://x.com/Irregulaaaar)
 ![Discord](https://img.shields.io/badge/Discord-irregulaaar-B79CFF?style=for-the-badge&labelColor=2A1A4A&logo=discord&logoColor=white)
 
@@ -10,21 +10,21 @@
 
 ## `$ whoami`
 
-Hola, soy **Kevin Sanchez** — **Irregular** en internet. Soy de Colombia y desde **marzo de 2025** estoy metido en esto del desarrollo web. Ya sabía algo de programación antes, pero seamos honestos: **no soy un experto en nada de esto todavía**. Estoy aprendiendo sobre la marcha — rompiendo cosas, buscando cómo funcionan y volviéndolas a armar.
+Hi, I'm **Kevin Sanchez** — **Irregular** online. I'm from Colombia and since **March 2025** I've been getting into web development. I already knew some programming before, but let's be honest: **I'm not an expert in any of this yet**. I'm learning as I go — breaking things, figuring out how they work, and putting them back together.
 
-La parte visual me atrapó (el frontend, el detalle, el CSS), pero eso no me hace pro: me hace alguien curioso que lleva poco tiempo y le pone ganas. Este perfil es parte de ese aprendizaje, no el currículum de alguien que ya la tiene clara.
+The visual side hooked me (frontend, details, CSS), but that doesn't make me a pro: it makes me a curious person who's been at this for a short time and puts in the effort. This profile is part of that learning process, not the résumé of someone who already has it all figured out.
 
-Cuando no estoy peleándome con CSS, estoy automatizando cosas en Linux, mirando cómo funciona Wayland o construyendo proyectos que probablemente nadie me pidió. Unos salen bien, otros quedan a medias, y está bien: así se aprende.
+When I'm not fighting with CSS, I'm automating things on Linux, looking into how Wayland works, or building projects nobody asked for. Some turn out fine, others stay half-done, and that's okay: that's how you learn.
 
-## ⚡ Ahora
+## ⚡ Now
 
-- 🔭 **Aprendiendo en público** — proyectos pequeños, errores incluidos.
-- 🌱 **Intentando entender React de verdad** antes de pensar en full-stack.
-- 📱 **Aprendiendo Android con Kotlin**, construyendo Lumi sobre la marcha.
-- 🧪 **Trasteando** Linux, Wayland, X11 y automatizaciones que probablemente no necesito.
-- 🇨🇴 **Desde** Colombia.
+- 🟣 **Learning in public** — small projects, mistakes included.
+- 🟣 **Trying to truly understand React** before even thinking about full-stack.
+- 🟣 **Learning Android with Kotlin**, building Lumi along the way.
+- 🟣 **Tinkering with** Linux, Wayland, X11 and automations I probably don't need.
+- 🟣 **From** Colombia.
 
-## 🌸 Proyecto destacado
+## 🌸 Featured project
 
 <div align="center">
 
@@ -32,22 +32,22 @@ Cuando no estoy peleándome con CSS, estoy automatizando cosas en Linux, mirando
 
 ### 🎧 Lumi
 
-Reproductor de música y video para Android: biblioteca local con artistas, tags y
-playlists, visualizador en vivo, letras sincronizadas, 8 temas (morado incluido 💜),
-4 idiomas y descargas de YouTube desde la propia app.
+Music and video player for Android: local library with artists, tags and
+playlists, live visualizer, synchronized lyrics, 8 themes (purple included 💜),
+4 languages and YouTube downloads right from the app.
 
-Es mi primer proyecto en Android y el más grande que he hecho: salió a punta de
-aprender sobre la marcha, con errores en el camino. Lejos de perfecto, pero es mío.
+It's my first Android project and the biggest thing I've ever made: it came
+together by learning as I went, mistakes along the way. Far from perfect, but it's mine.
 
 <sub>Kotlin · Jetpack Compose · Media3 · Room · yt-dlp</sub>
 
-[![Repositorio](https://img.shields.io/badge/repo-Irregulaar%2Flumi--player-7C5AED?style=for-the-badge&labelColor=2A1A4A)](https://github.com/Irregulaar/lumi-player)
-[![Última versión](https://img.shields.io/github/v/release/Irregulaar/lumi-player?label=%C3%BAltima%20versi%C3%B3n&color=9C7CFF&style=for-the-badge)](https://github.com/Irregulaar/lumi-player/releases/latest)
-[![Descargas](https://img.shields.io/github/downloads/Irregulaar/lumi-player/total?label=descargas&color=B79CFF&style=for-the-badge)](https://github.com/Irregulaar/lumi-player/releases)
+[![Repository](https://img.shields.io/badge/repo-Irregulaar%2Flumi--player-7C5AED?style=for-the-badge&labelColor=2A1A4A)](https://github.com/Irregulaar/lumi-player)
+[![Latest version](https://img.shields.io/github/v/release/Irregulaar/lumi-player?label=latest%20version&color=9C7CFF&style=for-the-badge)](https://github.com/Irregulaar/lumi-player/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Irregulaar/lumi-player/total?label=downloads&color=B79CFF&style=for-the-badge)](https://github.com/Irregulaar/lumi-player/releases)
 
 </div>
 
-## 🧰 Cosas que he tocado (y sigo aprendiendo)
+## 🧰 Things I've touched (and I'm still learning)
 
 <div align="center">
 
@@ -68,13 +68,13 @@ aprender sobre la marcha, con errores en el camino. Lejos de perfecto, pero es m
 
 </div>
 
-Seamos sinceros: **no domino ninguno de estos**. Son cosas que he tocado para hacer proyectos pequeños, en niveles muy distintos: con el frontend (**React**, **Tailwind**, **Vite**) me defiendo un poco más; **Python** me ha servido para automatizar y experimentar; **Kotlin** y **Android** son nuevísimos para mí (Lumi es mi primera app); y de **Lua**, **SQL** y **Linux** sé lo suficiente para moverme… y para saber cuándo culpar a Wayland.
+Let's be honest: **I don't master any of these**. They're things I've touched to make small projects, at very different levels: frontend (**React**, **Tailwind**, **Vite**) is where I get by a bit more; **Python** has served me for automating and experimenting; **Kotlin** and **Android** are brand new to me (Lumi is my first app); and from **Lua**, **SQL** and **Linux** I know enough to get around… and enough to know when to blame Wayland.
 
-Si sabés más que yo de algo de esto, cualquier consejo es bienvenido: estoy acá para aprender.
+If you know more than me about any of this, any advice is welcome: I'm here to learn.
 
 <div align="center">
   <br>
-  <sub>"Amamos lo que amamos. La razón no entra en juego." — Patrick Rothfuss</sub>
+  <sub>"We love what we love. Reason does not enter into play." — Patrick Rothfuss</sub>
   <br><br>
-  <sub>Hecho con 💜 desde Colombia · <a href="https://irregulaaar.vercel.app">portafolio</a> · <a href="https://x.com/Irregulaaaar">X</a> · Discord <code>irregulaaar</code></sub>
+  <sub>Made with 💜 from Colombia · <a href="https://irregulaaar.vercel.app">portfolio</a> · <a href="https://x.com/Irregulaaaar">X</a> · Discord <code>irregulaaar</code></sub>
 </div>
