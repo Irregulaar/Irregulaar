@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-purple.png" alt="Irregulaar — Kevin Sanchez, frontend developer from Colombia" width="100%">
+<img src="./assets/banner-purple.png" alt="Irregulaar — Kevin Sanchez, developer from Colombia" width="100%">
 
 [![Portfolio](https://img.shields.io/badge/portfolio-irregulaaar.vercel.app-7C5AED?style=for-the-badge&labelColor=2A1A4A&logo=vercel&logoColor=white)](https://irregulaaar.vercel.app)
 [![X](https://img.shields.io/badge/x-@Irregulaaaar-9C7CFF?style=for-the-badge&labelColor=2A1A4A&logo=x&logoColor=white)](https://x.com/Irregulaaaar)
@@ -12,7 +12,7 @@
 
 Hi, I'm **Kevin Sanchez** — **Irregular** online. I'm from Colombia and since **March 2025** I've been getting into web development. I already knew some programming before, but let's be honest: **I'm not an expert in any of this yet**. I'm learning as I go — breaking things, figuring out how they work, and putting them back together.
 
-The visual side hooked me (frontend, details, CSS), but that doesn't make me a pro: it makes me a curious person who's been at this for a short time and puts in the effort. This profile is part of that learning process, not the résumé of someone who already has it all figured out.
+The visual side hooked me (interfaces, details, CSS), but that doesn't make me a pro: it makes me a curious person who's been at this for a short time and puts in the effort. This profile is part of that learning process, not the résumé of someone who already has it all figured out.
 
 When I'm not fighting with CSS, I'm automating things on Linux, looking into how Wayland works, or building projects nobody asked for. Some turn out fine, others stay half-done, and that's okay: that's how you learn.
 
@@ -68,7 +68,7 @@ together by learning as I went, mistakes along the way. Far from perfect, but it
 
 </div>
 
-Let's be honest: **I don't master any of these**. They're things I've touched to make small projects, at very different levels: frontend (**React**, **Tailwind**, **Vite**) is where I get by a bit more; **Python** has served me for automating and experimenting; **Kotlin** and **Android** are brand new to me (Lumi is my first app); and from **Lua**, **SQL** and **Linux** I know enough to get around… and enough to know when to blame Wayland.
+Let's be honest: **I don't master any of these**. They're things I've touched to make small projects, at very different levels: with **React**, **Tailwind** and **Vite** I get by a bit more; **Python** has served me for automating and experimenting; **Kotlin** and **Android** are brand new to me (Lumi is my first app); and from **Lua**, **SQL** and **Linux** I know enough to get around… and enough to know when to blame Wayland.
 
 If you know more than me about any of this, any advice is welcome: I'm here to learn.
 
